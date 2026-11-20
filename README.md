@@ -6,7 +6,7 @@ We did this in a previous assignment. You can review how to fork a repository at
 
 ## Step 2: Download the Google Colab notebook and data files from this repository
 
-![Notebook file Right-Click Save Link As to Download File](https://github.com/cmcntsh/N6429_RefiningTroubleshootingWorkflows/raw/refs/heads/main/Week14_Troubleshoot_SQL_Python_Pipeline_Student.ipynb)
+![Notebook file Right-Click Save Link As to Download File](https://github.com/cmcntsh/N6429_RefiningTroubleshootingWorflows/raw/refs/heads/main/Week14_Troubleshoot_SQL_Python_Pipeline_Student.ipynb)
 
 (If you just use a regular click on the link above, the raw JSON file will display in your browser window.)
 
